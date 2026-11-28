@@ -9,6 +9,7 @@ const BOARDS = {
       { school: 'Matchborough First School', area: 'Worcestershire', points: 33 },
       { school: 'St Michael’s Catholic Primary Academy', area: 'Wolverhampton', points: 29 },
       { school: 'Sunnyfields Primary', area: 'South Yorkshire', points: 29 },
+      { school: 'Netherton Infant School', area: 'Cumbria', points: 28 },
       { school: 'St Mary’s RC Primary', area: 'Lancashire', points: 28 },
       { school: 'St Alban’s Catholic Primary', area: 'Cheshire', points: 21 },
       { school: 'Binbrook C of E Primary', area: 'Lincolnshire', points: 19 },
@@ -46,8 +47,11 @@ const BOARDS = {
     ],
   },
   secondary: {
-    note: 'First Swing launches in 2027. Could your school be the first name on the board?',
-    schools: [],
+    note: 'First Swing 2027 · National Putting Challenge.',
+    schools: [
+      { school: 'Ilford County High School (Eagles)', area: 'Essex', points: 18 },
+      { school: 'Ilford County High School (Hawks)', area: 'Essex', points: 13 },
+    ],
   },
 };
 
